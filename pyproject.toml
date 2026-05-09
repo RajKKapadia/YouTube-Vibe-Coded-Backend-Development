@@ -1,0 +1,31 @@
+[project]
+name = "youtube-vibe-coded-backend-development"
+version = "0.1.0"
+description = "Production-style FastAPI speech-to-text backend"
+readme = "README.md"
+requires-python = ">=3.12.11"
+dependencies = [
+    "alembic>=1.17.2",
+    "anyio>=4.13.0",
+    "asyncpg>=0.30.0",
+    "fastapi>=0.136.1",
+    "faster-whisper>=1.2.1",
+    "minio>=7.2.20",
+    "python-dotenv>=1.2.2",
+    "python-multipart>=0.0.20",
+    "redis>=7.1.0",
+    "rq>=2.6.0",
+    "sqlalchemy>=2.0.44",
+    "uvicorn[standard]>=0.46.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=9.0.0",
+    "pytest-asyncio>=1.3.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+asyncio_mode = "auto"
